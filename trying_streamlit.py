@@ -3,8 +3,7 @@ import streamlit as st
 st.title("This is a Streamlit trial !")
 st.subheader("And this is the subheader")
 st.header("And this is the header")
-st.text("Nigga nigga heheheheh nigga nigga text texte tx et")
-st.markdown("**NIGGA TE AMO** *Mucho mucho*")
+
 
 st.markdown("> So this is blockquote !!!")
 
